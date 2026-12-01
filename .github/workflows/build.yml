@@ -21,14 +21,15 @@ jobs:
           distribution: 'temurin'
 
       - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
+        uses: android-actions/setup-android@v4
+        with:
+          packages: platform-tools
+          accept-android-sdk-licenses: true
 
       - name: Install Android SDK Packages
         run: |
           sdkmanager --install "platforms;android-34"
           sdkmanager --install "build-tools;34.0.0"
-          sdkmanager --install "platform-tools"
-          yes | sdkmanager --licenses
 
       - name: Make gradlew executable
         run: chmod +x gradlew

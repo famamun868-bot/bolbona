@@ -20,6 +20,14 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
+      - name: Setup Gradle 8.2.1
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.2.1'
+
+      - name: Check Gradle Version
+        run: gradle --version
+
       - name: Setup Android SDK
         uses: android-actions/setup-android@v4
         with:
@@ -30,9 +38,6 @@ jobs:
         run: |
           sdkmanager --install "platforms;android-34"
           sdkmanager --install "build-tools;34.0.0"
-
-      - name: Make gradlew executable
-        run: chmod +x gradlew
 
       - name: Build Debug APK
         run: ./gradlew assembleDebug

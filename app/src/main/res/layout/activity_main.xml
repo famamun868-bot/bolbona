@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#121212">
+
+    <TextView
+        android:text="CamReplace"
+        android:textSize="28sp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:text="কোনো ভিডিও সিলেক্ট নেই"
+        android:textSize="14sp"
+        android:textColor="#AAAAAA"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btnSelectVideo"
+        android:text="📂  সিলেক্ট ভিডিও"
+        android:textSize="16sp"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#1E88E5"
+        android:textColor="#FFFFFF"/>
+
+    <Button
+        android:id="@+id/btnReplace"
+        android:text="🎥  রিপ্লেস ক্যামেরা"
+        android:textSize="16sp"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="#43A047"
+        android:textColor="#FFFFFF"/>
+
+    <Button
+        android:id="@+id/btnStop"
+        android:text="⛔  স্টপ"
+        android:textSize="16sp"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:backgroundTint="#E53935"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
